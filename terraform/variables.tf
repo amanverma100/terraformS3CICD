@@ -13,13 +13,13 @@ variable "project_name" {
 variable "github_repo_owner" {
   description = "GitHub username"
   type        = string
-  default     = "NavyaKolisetty"
+  default     = "amanverma100"
 }
 
 variable "github_repo_name" {
   description = "GitHub repository name"
   type        = string
-  default     = "use-case"
+  default     = "terraformS3CICD"
 }
 
 variable "github_branch" {
